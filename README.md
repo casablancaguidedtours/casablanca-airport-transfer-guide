@@ -22,7 +22,7 @@ The airport train to Casa Voyageurs station is a real option and suits light-bag
 
 Transfers are priced by written quote only, based on your flight, destination and group size. Send your flight number, date and group size on WhatsApp: **+212 701 664 704**.
 
-More detail: [Casablanca Airport Transfer](https://www.casablancaguidedtours.com/casablanca-airport-transfer) — casablancaguidedtours.com
+More detail: [Casablanca Airport Transfer](https://www.casablancaguidedtours.com/airport-transfers) — casablancaguidedtours.com
 
 
 
