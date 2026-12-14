@@ -26,3 +26,18 @@ More detail: [Casablanca Airport Transfer](https://www.casablancaguidedtours.com
 
 
 
+
+
+## More Casablanca guides
+
+**Book this transfer:** [Casablanca airport transfers with Casablanca Guided Tours](https://www.casablancaguidedtours.com/airport-transfers)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tours](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Casablanca shore excursion guide](https://casablancaguidedtours.github.io/casablanca-shore-excursion-guide/)
+- [Casablanca shore excursion planner](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Hassan II Mosque guided visit](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Private driver in Casablanca](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Family tours in Casablanca](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Honeymoon tours in Casablanca](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
